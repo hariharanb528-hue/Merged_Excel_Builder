@@ -2,7 +2,7 @@
 
 A free browser tool that turns a long BOM or supplier invoice Excel into the short, category-wise summary a courier asks for before an electronics shipment goes out.
 
-**Live tool:** https://YOUR-USERNAME.github.io/merged-excel-builder/
+**Live tool:** https://hariharanb528-hue.github.io/Merged_Excel_Builder/
 
 ## The problem
 
