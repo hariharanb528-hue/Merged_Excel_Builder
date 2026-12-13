@@ -14,7 +14,7 @@ An electronics order can have hundreds of different parts. Before shipping, the 
 2. **Sorts every line:** puts each part in a category from its description, with part-number patterns as backup. Lines it can't sort are shown so you can pick a category.
 3. **Groups and totals:** number of lines, quantity and value per category, kept within a line limit you set.
 4. **Writes the Excel:** every original line on the left and the merged summary on the right, linked with live formulas so both sides always match.
-
+5. **Checks against the invoice:** add the supplier's invoice PDF and every line, quantity and price is compared with the Excel, so nothing goes to the courier with a missing line or wrong total. You can also build the merged Excel straight from the invoice PDF.
 ## Privacy
 
 Everything runs in your browser. Your file is never uploaded anywhere, and there's nothing to install or log into.
